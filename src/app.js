@@ -1,14 +1,11 @@
 const express = require('express');
+const assetsRouter = require('./routes/assets');
+
 const app = express();
 
 app.use(express.json());
 
-app.get('/health', (req, res) => {
-  res.json({ status: 'ok', task: 'BE-034' });
-});
-
-app.use('/assets', require('./routes/assets'));
-
-app.get('/', (req, res) => res.json({ msg: 'Use /assets?tags=design&page=1' }));
+app.get('/health', (req, res) => res.json({ status: 'ok' }));
+app.use('/assets', assetsRouter);
 
 module.exports = app;

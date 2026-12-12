@@ -42,3 +42,7 @@ describe('BE-034 Asset Catalogue', () => {
     expect(res.body.tags).toEqual(['design']);
   });
 });
+
+afterAll(async () => {
+  await new Promise((resolve) => db.close(() => resolve()));
+});
