@@ -1,1 +1,1 @@
-# Asset Catalogue BE-034 - Node version starter
+# Asset Catalogue BE-034 
